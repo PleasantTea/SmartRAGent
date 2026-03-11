@@ -141,23 +141,5 @@ chatchat start -a
 
 本项目代码遵循 [Apache-2.0](LICENSE) 协议。
 
-### 联系我们
 
-#### Telegram
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white "langchain-chatchat")](https://t.me/+RjliQ3jnJ1YyN2E9)
-
-### 引用
-
-如果本项目有帮助到您的研究，请引用我们：
-
-```
-@software{langchain_chatchat,
-    title        = {{langchain-chatchat}},
-    author       = {Liu, Qian and Song, Jinke, and Huang, Zhiguo, and Zhang, Yuxuan, and glide-the, and Liu, Qingwei},
-    year         = 2024,
-    journal      = {GitHub repository},
-    publisher    = {GitHub},
-    howpublished = {\url{https://github.com/chatchat-space/Langchain-Chatchat}}
-}
-```
